@@ -127,9 +127,11 @@ export const projects = [
   {
     title: 'Quantbot',
     description:
-      'In progress: an options paper-trading system (simulated money only) that tests a rules-based strategy. Technical indicators screen 3-minute price candles against the 15-minute trend, then Claude reviews each setup and picks a liquid call or put. A dashboard tracks positions, trade history, and risk limits.',
+      // Approved by Yury 2026-11-30. Describes the testing setup only: there are no
+      // trusted backtest or A/B results yet, so never add profit or win-rate figures.
+      'In progress: an options paper-trading system (simulated money only). Technical indicators screen 3-minute price candles against the 15-minute trend, and Claude reviews each valid setup. To find out whether the strategy really works, I built a backtester with a random-entry baseline and a live A/B test that compares Claude\'s choices with a rules-only portfolio. It runs on its own on a Google Cloud server.',
     tags: ['Python', 'FastAPI', 'React', 'Claude API'],
-    highlights: ['Rules-based screening', 'Paper trading', 'Risk limits'],
+    highlights: ['Backtesting', 'A/B test of AI decisions', 'Runs 24/7 in the cloud'],
     link: null,
     repo: null,
     privateRepo: true,
