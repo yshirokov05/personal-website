@@ -77,6 +77,21 @@ export const projects = [
     // run never writes the same milestone twice. The card shows the first 3.
     updates: [
       {
+        date: '2026-11-30',
+        text: 'Made brokerage accounts linkable through Plaid with their own "Link brokerage" button, and kept a second login at the same bank as its own connection.',
+        prs: [298],
+      },
+      {
+        date: '2026-11-30',
+        text: 'Added daily per-user and site-wide limits on AI usage, plus an automatic daily check that the Stripe checkout still works.',
+        prs: [287, 300],
+      },
+      {
+        date: '2026-11-30',
+        text: 'Made the home page load faster on phones by downloading only the code public pages need and loading sign-in in the background.',
+        prs: [302],
+      },
+      {
         date: '2026-11-23',
         text: 'Added a Premium net worth forecast: a Monte Carlo simulation of where net worth could be in 1 or 5 years, shown as a likely range and labeled as a projection.',
         prs: [280],
@@ -90,21 +105,6 @@ export const projects = [
         date: '2026-11-23',
         text: 'Made state taxes more precise: separate 2025 and 2026 tables, real head-of-household rates, and city and county income taxes such as New York City and Philadelphia.',
         prs: [277, 279, 281],
-      },
-      {
-        date: '2026-11-21',
-        text: 'Turned the tax estimate into a full return: deductions, credits (child, education, Earned Income), and the final refund or amount owed.',
-        prs: [232, 252, 264],
-      },
-      {
-        date: '2026-11-21',
-        text: 'Made bank data refresh on its own with Plaid webhooks and automatic sync, and made sure a failed bank read can never overwrite saved data.',
-        prs: [233, 251],
-      },
-      {
-        date: '2026-11-21',
-        text: 'Hardened security for the beta: a separate encryption key for each kind of secret, revoked-login checks, and limits on two-factor code guesses.',
-        prs: [229, 239, 240, 244],
       },
     ],
     link: 'https://perfinlab.com/',
