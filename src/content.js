@@ -127,11 +127,12 @@ export const projects = [
   {
     title: 'Quantbot',
     description:
-      // Approved by Yury 2026-11-30. Describes the testing setup only: there are no
-      // trusted backtest or A/B results yet, so never add profit or win-rate figures.
-      'In progress: an options paper-trading system (simulated money only). Technical indicators screen 3-minute price candles against the 15-minute trend, and Claude reviews each valid setup. To find out whether the strategy really works, I built a backtester with a random-entry baseline and a live A/B test that compares Claude\'s choices with a rules-only portfolio. It runs on its own on a Google Cloud server.',
+      // Updated 2026-12-02 at Yury's request with the final research results (no edge
+      // found). Keep it honest: never claim the bot is profitable or that buy-and-hold
+      // was "proved" best. Wording matches the master resume.
+      'An options paper-trading system (simulated money only): technical indicators flag setups, Claude reviews them and picks contracts, and a React dashboard shows what the bot sees. It runs 24/7 on a Google Cloud server. The real work was testing it honestly. An 18-month backtest on 1-minute data (303 trades, modeled bid/ask fills, 200 random-entry baselines) found no edge: about -1.6% per trade. I then ran a planned program of 30 strategies, each checked for look-ahead bias and against random timing, with later years held back for testing. None beat simply holding SPY after costs and taxes on 2016 to 2021 data.',
     tags: ['Python', 'FastAPI', 'React', 'Claude API'],
-    highlights: ['Backtesting', 'A/B test of AI decisions', 'Runs 24/7 in the cloud'],
+    highlights: ['18-month backtest, 303 trades', '30 strategies tested', 'Honest result: no edge found'],
     link: null,
     repo: null,
     privateRepo: true,
