@@ -77,6 +77,21 @@ export const projects = [
     // run never writes the same milestone twice. The card shows the first 3.
     updates: [
       {
+        date: '2026-12-07',
+        text: 'Added insurance tracking: the app spots recurring premiums in bank charges and confirms each policy with a few taps, or fills one in from a photo of the card for the user to check before saving.',
+        prs: [309, 310],
+      },
+      {
+        date: '2026-12-07',
+        text: 'Made the tax estimate cover more cases: retirement contribution limits by age, the IRA deduction phase-out, a spouse\'s age, the kiddie tax, and gross pay estimated from take-home paychecks.',
+        prs: [313],
+      },
+      {
+        date: '2026-12-07',
+        text: 'Turned on a strict security policy that blocks scripts from unknown sites, and made the database\'s access rules go live automatically with every release.',
+        prs: [311],
+      },
+      {
         date: '2026-11-30',
         text: 'Made brokerage accounts linkable through Plaid with their own "Link brokerage" button, and kept a second login at the same bank as its own connection.',
         prs: [298],
@@ -90,21 +105,6 @@ export const projects = [
         date: '2026-11-30',
         text: 'Made the home page load faster on phones by downloading only the code public pages need and loading sign-in in the background.',
         prs: [302],
-      },
-      {
-        date: '2026-11-23',
-        text: 'Added a Premium net worth forecast: a Monte Carlo simulation of where net worth could be in 1 or 5 years, shown as a likely range and labeled as a projection.',
-        prs: [280],
-      },
-      {
-        date: '2026-11-23',
-        text: 'Added a "What\'s worth it to you?" card: users rate how much they enjoy each kind of non-essential spending, and the app suggests cuts to the least-valued, with each cut\'s 5-year effect.',
-        prs: [278, 282],
-      },
-      {
-        date: '2026-11-23',
-        text: 'Made state taxes more precise: separate 2025 and 2026 tables, real head-of-household rates, and city and county income taxes such as New York City and Philadelphia.',
-        prs: [277, 279, 281],
       },
     ],
     link: 'https://perfinlab.com/',
