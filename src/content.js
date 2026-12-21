@@ -77,6 +77,11 @@ export const projects = [
     // run never writes the same milestone twice. The card shows the first 3.
     updates: [
       {
+        date: '2026-12-21',
+        text: 'Added automatic production health checks after every release, plus site-down alerts that open a tracked issue and close it once the site recovers.',
+        prs: [320],
+      },
+      {
         date: '2026-12-07',
         text: 'Added insurance tracking: the app spots recurring premiums in bank charges and confirms each policy with a few taps, or fills one in from a photo of the card for the user to check before saving.',
         prs: [309, 310],
@@ -100,11 +105,6 @@ export const projects = [
         date: '2026-11-30',
         text: 'Added daily per-user and site-wide limits on AI usage, plus an automatic daily check that the Stripe checkout still works.',
         prs: [287, 300],
-      },
-      {
-        date: '2026-11-30',
-        text: 'Made the home page load faster on phones by downloading only the code public pages need and loading sign-in in the background.',
-        prs: [302],
       },
     ],
     link: 'https://perfinlab.com/',
